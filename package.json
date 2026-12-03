@@ -1,6 +1,6 @@
 {
   "name": "receipt-scanner",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "REST CRUD receipt scanner that pulls receipts from Google Drive, OCRs them, and stores structured data.",
   "main": "server.js",
   "scripts": {
@@ -20,7 +20,7 @@
     "canvas": "^3.2.3",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "googleapis": "^174.0.1",
+    "googleapis": "^190.0.0",
     "multer": "^2.5.0",
     "pdf-parse": "^2.4.5",
     "pdfjs-dist": "^6.3.289",
